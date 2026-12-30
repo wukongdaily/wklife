@@ -1,54 +1,116 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <title>悟空新百科资源站</title>
+  <title>悟空新百科资源站 · 悟空的日常</title>
+  <meta name="description" content="悟空的日常配套资源站：付费咨询、自制脚本、自制 Docker、往期视频、使用指南与常见问题。">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="//cdn.jsdmirror.com/npm/docsify@4/lib/themes/vue.css">
+  <link rel="icon" type="image/png" href="res/favicon.png">
+  <link rel="apple-touch-icon" href="res/favicon.png">
+  <link rel="stylesheet" href="res/style.css">
+  <link rel="stylesheet" href="res/wklife.css">
 </head>
 <body>
-  <div id="app">加载中...</div>
 
-  <script>
-    window.$docsify = {
-      name: '悟空新百科资源站',
-      repo: '',
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#/">
+      <img class="logo" src="res/favicon.png" alt="悟空的日常">
+      <span>悟空新百科<small>WKLIFE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#/" data-route="#/">首页</a>
+      <a href="https://wukongdaily.github.io/consulting.html" target="_blank" rel="noopener">付费咨询 ↗</a>
+      <a href="#/script" data-route="#/script">自制脚本</a>
+      <a href="#/docker" data-route="#/docker">自制Docker</a>
+      <a href="#/video" data-route="#/video">往期视频</a>
+      <a href="#/guide" data-route="#/guide">使用指南</a>
+      <a href="#/faq" data-route="#/faq">常见问题</a>
+      <a class="nav-cta" href="#/donate">赞助作者</a>
+    </nav>
+  </div>
+</header>
 
-      search: {
-        maxAge: 86400000, // Expiration time, the default one day
-        paths: [], // or 'auto'
-        placeholder: '搜索...',
+<section class="hero wrap" style="padding-block:56px 26px">
+  <div class="kicker">WKLIFE · 悟空的日常 · 资源站</div>
+  <h1>把折腾过的技术，<span class="hl">都放在这里</span></h1>
+  <p class="lead">教程配套脚本、自制 Docker、往期视频与付费咨询——一站取用。</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="https://wukongdaily.github.io/" target="_blank" rel="noopener">🐵 悟空的日常（主站）</a>
+    <a class="btn" href="#/script">自制脚本</a>
+    <a class="btn" href="#/docker">自制 Docker</a>
+  </div>
+  <div class="badges">
+    <a class="badge" href="https://github.com/wukongdaily" target="_blank" rel="noopener">GitHub <b>↗</b></a>
+    <a class="badge" href="https://space.bilibili.com/250915741" target="_blank" rel="noopener">B站 <b>↗</b></a>
+    <a class="badge" href="https://www.youtube.com/@wukongdaily" target="_blank" rel="noopener">YouTube <b>↗</b></a>
+    <a class="badge" href="https://wkdaily.cpolar.cn" target="_blank" rel="noopener">博客 <b>↗</b></a>
+  </div>
+</section>
 
-        // Localization
-        placeholder: {
-          '/': '搜索...',
-        },
+<main class="wrap">
+  <div id="app">加载中…</div>
+</main>
 
-        noData: '找不到结果',
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <div class="brand" style="margin-bottom:8px"><img class="logo" src="res/favicon.png" alt=""> 悟空新百科资源站</div>
+      <nav class="fl">
+        <a href="https://wukongdaily.github.io/consulting.html" target="_blank" rel="noopener">付费咨询</a>
+        <a href="#/script">自制脚本</a>
+        <a href="#/docker">自制Docker</a>
+        <a href="#/bussiness">商业合作</a>
+        <a href="#/qq">群号获取</a>
+      </nav>
+    </div>
+    <div style="text-align:right">
+      <nav class="fl">
+        <a href="https://wukongdaily.github.io/" target="_blank" rel="noopener">主站</a>
+        <a href="https://github.com/wukongdaily" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://space.bilibili.com/250915741" target="_blank" rel="noopener">B站</a>
+        <a href="https://www.youtube.com/@wukongdaily" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://wkdaily.cpolar.cn" target="_blank" rel="noopener">博客</a>
+      </nav>
+      <div class="cr">© 2026 悟空的日常 · wklife</div>
+    </div>
+  </div>
+</footer>
 
-        // Localization
-        noData: {
-          '/': '找不到结果',
-        },
+<script>
+  window.$docsify = {
+    name: '悟空新百科资源站',
+    repo: '',
+    loadSidebar: false,
+    loadNavbar: false,
+    subMaxLevel: 2,
+    themeColor: '#b5670f',
+    auto2top: true,
+    relativePath: true
+  };
 
-        // Headline depth, 1 - 6
-        depth: 1,
-
-        hideOtherSidebarContent: false, // whether or not to hide other sidebar content
-
-      },
-
-      // 自动跳转的首页内容（默认就是 README.md）
-      loadSidebar: true,      // 启用侧边栏
-      loadNavbar: true,       // 启用顶部导航栏
-      subMaxLevel: 2,         // 支持多级标题
-    }
-  </script>
-  <!-- Docsify v4 -->
-  <script src="//cdn.jsdmirror.com/npm/docsify@4"></script>
-  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
-  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-php.min.js"></script>
-  <script src="//cdn.jsdmirror.com/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
-  <script src="//cdn.jsdmirror.com/npm/docsify/lib/plugins/search.min.js"></script>
+  // 移动端菜单
+  document.getElementById('navToggle').onclick = function () {
+    document.getElementById('navLinks').classList.toggle('open');
+  };
+  // 路由高亮
+  function syncActive() {
+    var h = location.hash.split('?')[0];
+    if (h === '' || h === '#') h = '#/';
+    document.querySelectorAll('#navLinks a[data-route]').forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('data-route') === h);
+    });
+  }
+  window.addEventListener('hashchange', syncActive);
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('#navLinks a');
+    if (link) document.getElementById('navLinks').classList.remove('open');
+  });
+</script>
+<script src="//cdn.jsdmirror.com/npm/docsify@4"></script>
+<script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+<script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-php.min.js"></script>
+<script src="//cdn.jsdmirror.com/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
 </body>
 </html>

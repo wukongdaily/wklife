@@ -1,3 +1,7 @@
+<div class="note" style="margin:14px 0">
+  📢 <b>盒子助手现已推出两种新形态</b>：① 在线网页版（免安装，开箱即用）：<a href="https://wukongdaily.github.io/boxadb" target="_blank" rel="noopener"><b>https://wukongdaily.github.io/boxadb</b></a>　② 网页版 Docker 私有化部署（boxadb 镜像）：<a href="#/docker?id=boxadb">部署方法见这里</a>。下方旧版 docker 教程仅作历史参考。
+</div>
+
 ## 你可以根据视频id搜索
  [![Bilibili](https://img.shields.io/badge/Bilibili-123456?logo=bilibili&logoColor=fff&labelColor=fb7299)](https://www.bilibili.com/video/BV1J4J3zAEDz) [![YouTube](https://img.shields.io/badge/YouTube-123456?logo=youtube&labelColor=ff0000)](https://youtu.be/WhtPERoU7PY)
  
@@ -7,15 +11,9 @@
  <br>该视频的id=`TcwQHtVOVXA`
 
 
-==============【快捷会员合租：戳下边】================
-
-[ChatGPT Plus | Netflix | Disney+ | Spotify | HBO |](https://naifei.pro/m/?rid=1p5c6/)
-
 ## BV1gCTYzmEnA|TcwQHtVOVXA
 该视频主要是讲如何利用群晖NAS 给索尼电视安装xapk格式的流媒体软件。
 <br>视频里提到的docker镜像名称:`wukongdaily/box`
-- 盒子助手docker版 离线包
-[国内下载地址(x86-64)](https://slink.ltd/https://github.com/wukongdaily/DockerTarBuilder/releases/download/DockerTarBuilder-AMD64/wukongdaily_box-amd64.tar.gz)
 
 ## 威联通NAS使用盒子助手docker版
 ```
